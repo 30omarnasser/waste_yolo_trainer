@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ML artefacts (large, user-specific)
+*.pt
+*.onnx
+*.engine
+runs/
+mlruns/
+mlflow.db
+
+# Feedback data (machine-specific paths)
+yolo_feedback/
+
+# OS
+.DS_Store
+Thumbs.db
